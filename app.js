@@ -1,7 +1,7 @@
 const apiKey = "c1ccaf4e2d504208a9951600262111"
 const baseUrl = "https://api.weatherapi.com/v1"
 
-fetch('https://api.weatherapi.com/v1/current.json?key=c1ccaf4e2d504208a9951600262111&q=Panadura')
+fetch('https://api.weatherapi.com/v1/current.json?key=c1ccaf4e2d504208a9951600262111&q=Kandy')
     .then(res => res.json())
     .then(data => {
         console.log(data);
