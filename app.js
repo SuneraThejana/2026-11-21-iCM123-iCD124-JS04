@@ -1,4 +1,4 @@
-const apiKey = ""
+const apiKey = "bdf15ef4a1514140b35105030261210"
 const baseUrl = "https://api.weatherapi.com/v1"
 
 // fetch(`${baseUrl}/current.json?key=${apiKey}&q=Kandy`)
